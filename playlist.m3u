@@ -1,14 +1,14 @@
 #EXTM3U
-# Updated: 2026-12-17 16:07:51 UTC [live]
+# Updated: 2026-12-17 20:31:30 UTC [live]
 # Source: https://www.tamiltvserial.com/all-bigg-boss-live-24-7/
 # Streams: 3
 
-#EXTINF:-1 tvg-name="Bigg Boss Live Telugu #1" group-title="Bigg Boss",Bigg Boss Live Telugu #1
-https://stream2.zoloj.com/stream/telugu.m3u8?sid=0e39d71005bf664cba9329cffdec2274e172a6ac1c8de18b867f45570ce69c73
+#EXTINF:-1 tvg-name="Bigg Boss Live Malayalam #1" group-title="Bigg Boss",Bigg Boss Live Malayalam #1
+https://stream2.zoloj.com/stream/malayalam.m3u8?sid=dcfa733283c7d802ab47659050d33c2a8a65e68b0818dbd757af0f0f124cb1ff
 
 #EXTINF:-1 tvg-name="Bigg Boss Live Tamil #2" group-title="Bigg Boss",Bigg Boss Live Tamil #2
-https://stream2.zoloj.com/stream/tamil.m3u8?sid=c164fd90cee7083c342fa3c5577b5f5b6f0fc3c6e1981a0a47a3fdbcbdc9f3e8
+https://stream2.zoloj.com/stream/tamil.m3u8?sid=de5b28e6e6f2627141dc03f1639f0e53d2fdd7cebf6c78d7185a0529ed221337
 
-#EXTINF:-1 tvg-name="Bigg Boss Live Malayalam #3" group-title="Bigg Boss",Bigg Boss Live Malayalam #3
-https://stream2.zoloj.com/stream/malayalam.m3u8?sid=1fed7728bdab98974a3970af61b05759df50b2d0a03d0a48307c7a3fe5b67f21
+#EXTINF:-1 tvg-name="Bigg Boss Live Telugu #3" group-title="Bigg Boss",Bigg Boss Live Telugu #3
+https://stream2.zoloj.com/stream/telugu.m3u8?sid=5cefac6bd91d1d8b9d078598defcce7e0a1bcc9dd828729f28a6d988214d4a65
 
