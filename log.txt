@@ -1,101 +1,99 @@
-2026-12-19 23:25:08,672 [INFO] ============================================================
-2026-12-19 23:25:08,672 [INFO] Auto Playlist Scraper v4
-2026-12-19 23:25:08,672 [INFO] ============================================================
-2026-12-19 23:25:08,681 [INFO] Fetching source: https://www.tamiltvserial.com/all-bigg-boss-live-24-7/
-2026-12-19 23:25:08,902 [INFO]   Short links: 3
-2026-12-19 23:25:08,902 [INFO]     https://maskr.blog/58TyuQQRSPFmvge8oLQq
-2026-12-19 23:25:08,902 [INFO]     https://maskr.blog/MNH5dIkHE9xF09T0aNAk
-2026-12-19 23:25:08,902 [INFO]     https://maskr.blog/AUPMfoXAbYeRBr0sKFtX
-2026-12-19 23:25:08,902 [INFO]   Iframes: 0
-2026-12-19 23:25:08,902 [INFO]   Direct m3u8: 0
-2026-12-19 23:25:08,902 [INFO] 
+2026-12-20 02:01:48,099 [INFO] ============================================================
+2026-12-20 02:01:48,099 [INFO] Auto Playlist Scraper v4
+2026-12-20 02:01:48,099 [INFO] ============================================================
+2026-12-20 02:01:48,108 [INFO] Fetching source: https://www.tamiltvserial.com/all-bigg-boss-live-24-7/
+2026-12-20 02:01:48,451 [INFO]   Short links: 3
+2026-12-20 02:01:48,451 [INFO]     https://maskr.blog/58TyuQQRSPFmvge8oLQq
+2026-12-20 02:01:48,451 [INFO]     https://maskr.blog/MNH5dIkHE9xF09T0aNAk
+2026-12-20 02:01:48,452 [INFO]     https://maskr.blog/AUPMfoXAbYeRBr0sKFtX
+2026-12-20 02:01:48,452 [INFO]   Iframes: 0
+2026-12-20 02:01:48,452 [INFO]   Direct m3u8: 0
+2026-12-20 02:01:48,452 [INFO] 
 Resolving: https://maskr.blog/58TyuQQRSPFmvge8oLQq
-2026-12-19 23:25:08,902 [INFO]     Hop 1: https://maskr.blog/58TyuQQRSPFmvge8oLQq
-2026-12-19 23:25:09,401 [INFO]     302 → https://kollypress.com/?source=maskr&token=Dn9qHyA4M0BKeNK4KEhjr2nnPRgHVg9e3QuKZqdXcKuY4YBKA0WVGtgdiJy6L0EtfFZzGBK5kfn_w3hrx_zeI0MVHJjmGm3xM0diPoMvt-A8P10LQor_NJgqyPAwv18LC-g_8eZr6ZnUZ0tbIuOiMmUHsvjjBT7r0uU8N1IT4ypkh8wTxhx7RGNt2awTVSwixn-I8IiKd1BzJc9yRRTr1OKwi4C9DavaolVnvZHdrqDxBQ75jnU1h6aLVVjXVg&intended=-ol1nNlXsiDGXlNaV_ODapuM_FL9eNMalQ56TyBprrhSMJD90NsOtDj8Ouel3eOxeA6AnbbDDeKyO4i2qWlnLb1N2Q-KliWuVLDfKcLWV4IC8MtGpA&ttl=1797722769&signature=7908cc3596c025767ecb92fdbc90f68ebb023b72b62e300436c4b7f5a13e14bd
-2026-12-19 23:25:09,401 [INFO]     Hop 2: https://kollypress.com/?source=maskr&token=Dn9qHyA4M0BKeNK4KEhjr2nnPRgHVg9e3QuKZqdXcKuY4YBKA0WVGtgdiJy6L0EtfFZzGBK5kfn_w3hrx_zeI0MVHJjmGm3xM0diPoMvt-A8P10LQor_NJgqyPAwv18LC-g_8eZr6ZnUZ0tbIuOiMmUHsvjjBT7r0uU8N1IT4ypkh8wTxhx7RGNt2awTVSwixn-I8IiKd1BzJc9yRRTr1OKwi4C9DavaolVnvZHdrqDxBQ75jnU1h6aLVVjXVg&intended=-ol1nNlXsiDGXlNaV_ODapuM_FL9eNMalQ56TyBprrhSMJD90NsOtDj8Ouel3eOxeA6AnbbDDeKyO4i2qWlnLb1N2Q-KliWuVLDfKcLWV4IC8MtGpA&ttl=1797722769&signature=7908cc3596c025767ecb92fdbc90f68ebb023b72b62e300436c4b7f5a13e14bd
-2026-12-19 23:25:09,401 [INFO]     ✅ Destination: https://kollypress.com/?source=maskr&token=Dn9qHyA4M0BKeNK4KEhjr2nnPRgHVg9e3QuKZqdXcKuY4YBKA0WVGtgdiJy6L0EtfFZzGBK5kfn_w3hrx_zeI0MVHJjmGm3xM0diPoMvt-A8P10LQor_NJgqyPAwv18LC-g_8eZr6ZnUZ0tbIuOiMmUHsvjjBT7r0uU8N1IT4ypkh8wTxhx7RGNt2awTVSwixn-I8IiKd1BzJc9yRRTr1OKwi4C9DavaolVnvZHdrqDxBQ75jnU1h6aLVVjXVg&intended=-ol1nNlXsiDGXlNaV_ODapuM_FL9eNMalQ56TyBprrhSMJD90NsOtDj8Ouel3eOxeA6AnbbDDeKyO4i2qWlnLb1N2Q-KliWuVLDfKcLWV4IC8MtGpA&ttl=1797722769&signature=7908cc3596c025767ecb92fdbc90f68ebb023b72b62e300436c4b7f5a13e14bd
-2026-12-19 23:25:09,401 [INFO]   → https://kollypress.com/?source=maskr&token=Dn9qHyA4M0BKeNK4KEhjr2nnPRgHVg9e3QuKZqdXcKuY4YBKA0WVGtgdiJy6L0EtfFZzGBK5kfn_w3hrx_zeI0MVHJjmGm3xM0diPoMvt-A8P10LQor_NJgqyPAwv18LC-g_8eZr6ZnUZ0tbIuOiMmUHsvjjBT7r0uU8N1IT4ypkh8wTxhx7RGNt2awTVSwixn-I8IiKd1BzJc9yRRTr1OKwi4C9DavaolVnvZHdrqDxBQ75jnU1h6aLVVjXVg&intended=-ol1nNlXsiDGXlNaV_ODapuM_FL9eNMalQ56TyBprrhSMJD90NsOtDj8Ouel3eOxeA6AnbbDDeKyO4i2qWlnLb1N2Q-KliWuVLDfKcLWV4IC8MtGpA&ttl=1797722769&signature=7908cc3596c025767ecb92fdbc90f68ebb023b72b62e300436c4b7f5a13e14bd
-2026-12-19 23:25:09,401 [INFO] 
+2026-12-20 02:01:48,452 [INFO]     Hop 1: https://maskr.blog/58TyuQQRSPFmvge8oLQq
+2026-12-20 02:01:48,871 [INFO]     302 → https://sportspib.com/?source=maskr&token=3s-UKf6TeqSErQcWGttEOYW-E4FWnwwMn7nP5aFpHg489hE1Ju_XRmVczria15JfdLdJnZY8QBHwN3mlqhumHkgcULAW_oZF7EpWhdhwVN4VtmdOWz35FAmoBwG3QwsOrtomDihuJLsO3pfzkdUfyL0FuDpVTPkfka3B867omez8QUdTnU5fd8lIiL_uQAD4Ij-kgiOqbLyESduMtRNvAgJMCNF4sGV1GqoY3VIi7i2EjsviU-UCWeIvqpCj&intended=yhqz34fCJI2XTELuoOv93D7_cIs_CiHldnOc0HOyR11unUOaav04M2meqV2RfSdTOWzW6hiDbSq5luNwHG9vEO9cT3E1P9g9sUz6zERQBUzkm7tIfg&ttl=1797732168&signature=40325b506a56f9175f74fdca0a74a5c123b336b616618b576eeb93f6a8b42593
+2026-12-20 02:01:48,871 [INFO]     Hop 2: https://sportspib.com/?source=maskr&token=3s-UKf6TeqSErQcWGttEOYW-E4FWnwwMn7nP5aFpHg489hE1Ju_XRmVczria15JfdLdJnZY8QBHwN3mlqhumHkgcULAW_oZF7EpWhdhwVN4VtmdOWz35FAmoBwG3QwsOrtomDihuJLsO3pfzkdUfyL0FuDpVTPkfka3B867omez8QUdTnU5fd8lIiL_uQAD4Ij-kgiOqbLyESduMtRNvAgJMCNF4sGV1GqoY3VIi7i2EjsviU-UCWeIvqpCj&intended=yhqz34fCJI2XTELuoOv93D7_cIs_CiHldnOc0HOyR11unUOaav04M2meqV2RfSdTOWzW6hiDbSq5luNwHG9vEO9cT3E1P9g9sUz6zERQBUzkm7tIfg&ttl=1797732168&signature=40325b506a56f9175f74fdca0a74a5c123b336b616618b576eeb93f6a8b42593
+2026-12-20 02:01:48,871 [INFO]     ✅ Destination: https://sportspib.com/?source=maskr&token=3s-UKf6TeqSErQcWGttEOYW-E4FWnwwMn7nP5aFpHg489hE1Ju_XRmVczria15JfdLdJnZY8QBHwN3mlqhumHkgcULAW_oZF7EpWhdhwVN4VtmdOWz35FAmoBwG3QwsOrtomDihuJLsO3pfzkdUfyL0FuDpVTPkfka3B867omez8QUdTnU5fd8lIiL_uQAD4Ij-kgiOqbLyESduMtRNvAgJMCNF4sGV1GqoY3VIi7i2EjsviU-UCWeIvqpCj&intended=yhqz34fCJI2XTELuoOv93D7_cIs_CiHldnOc0HOyR11unUOaav04M2meqV2RfSdTOWzW6hiDbSq5luNwHG9vEO9cT3E1P9g9sUz6zERQBUzkm7tIfg&ttl=1797732168&signature=40325b506a56f9175f74fdca0a74a5c123b336b616618b576eeb93f6a8b42593
+2026-12-20 02:01:48,871 [INFO]   → https://sportspib.com/?source=maskr&token=3s-UKf6TeqSErQcWGttEOYW-E4FWnwwMn7nP5aFpHg489hE1Ju_XRmVczria15JfdLdJnZY8QBHwN3mlqhumHkgcULAW_oZF7EpWhdhwVN4VtmdOWz35FAmoBwG3QwsOrtomDihuJLsO3pfzkdUfyL0FuDpVTPkfka3B867omez8QUdTnU5fd8lIiL_uQAD4Ij-kgiOqbLyESduMtRNvAgJMCNF4sGV1GqoY3VIi7i2EjsviU-UCWeIvqpCj&intended=yhqz34fCJI2XTELuoOv93D7_cIs_CiHldnOc0HOyR11unUOaav04M2meqV2RfSdTOWzW6hiDbSq5luNwHG9vEO9cT3E1P9g9sUz6zERQBUzkm7tIfg&ttl=1797732168&signature=40325b506a56f9175f74fdca0a74a5c123b336b616618b576eeb93f6a8b42593
+2026-12-20 02:01:48,871 [INFO] 
 Resolving: https://maskr.blog/MNH5dIkHE9xF09T0aNAk
-2026-12-19 23:25:09,401 [INFO]     Hop 1: https://maskr.blog/MNH5dIkHE9xF09T0aNAk
-2026-12-19 23:25:09,582 [INFO]     302 → https://sportspib.com/?source=maskr&token=BkUY4krxZcrTp-3XlmUwckEsuKaOmegSST_M-Y3_r9qrHdrCmvwZJRqVAiFhZnEHmRU10e2QNloLok-q95jxV6AteUYIl7abQOVHEkLR6tCndXsd920arNMOeUWpIit6GUn-bcGsypXyANm1rViFEvFCUy_kHzRg7J78MxeDxDnsFxYPnkKs6agLJq8P_cHTi1qEVk_iPgK2hQMNq-TFve5vQoYbxgPeptzLYqUOAP5aITtPSVcXgP1WCTTB&intended=dnxaHPZuxVewd1N4kB35utnnjR13lhbk97-750wKT8_KrlKBr94sm7osegOMACdGYquFNwdXMYDiDjDcYpoCoxWYXjyVuANP5AGcqqCmJDN4VkWmFRE&ttl=1797722769&signature=8ab7b33b3315e1e531e7726f851c923049f3c5fed21a555baddf1f3bc7616d76
-2026-12-19 23:25:09,582 [INFO]     Hop 2: https://sportspib.com/?source=maskr&token=BkUY4krxZcrTp-3XlmUwckEsuKaOmegSST_M-Y3_r9qrHdrCmvwZJRqVAiFhZnEHmRU10e2QNloLok-q95jxV6AteUYIl7abQOVHEkLR6tCndXsd920arNMOeUWpIit6GUn-bcGsypXyANm1rViFEvFCUy_kHzRg7J78MxeDxDnsFxYPnkKs6agLJq8P_cHTi1qEVk_iPgK2hQMNq-TFve5vQoYbxgPeptzLYqUOAP5aITtPSVcXgP1WCTTB&intended=dnxaHPZuxVewd1N4kB35utnnjR13lhbk97-750wKT8_KrlKBr94sm7osegOMACdGYquFNwdXMYDiDjDcYpoCoxWYXjyVuANP5AGcqqCmJDN4VkWmFRE&ttl=1797722769&signature=8ab7b33b3315e1e531e7726f851c923049f3c5fed21a555baddf1f3bc7616d76
-2026-12-19 23:25:09,582 [INFO]     ✅ Destination: https://sportspib.com/?source=maskr&token=BkUY4krxZcrTp-3XlmUwckEsuKaOmegSST_M-Y3_r9qrHdrCmvwZJRqVAiFhZnEHmRU10e2QNloLok-q95jxV6AteUYIl7abQOVHEkLR6tCndXsd920arNMOeUWpIit6GUn-bcGsypXyANm1rViFEvFCUy_kHzRg7J78MxeDxDnsFxYPnkKs6agLJq8P_cHTi1qEVk_iPgK2hQMNq-TFve5vQoYbxgPeptzLYqUOAP5aITtPSVcXgP1WCTTB&intended=dnxaHPZuxVewd1N4kB35utnnjR13lhbk97-750wKT8_KrlKBr94sm7osegOMACdGYquFNwdXMYDiDjDcYpoCoxWYXjyVuANP5AGcqqCmJDN4VkWmFRE&ttl=1797722769&signature=8ab7b33b3315e1e531e7726f851c923049f3c5fed21a555baddf1f3bc7616d76
-2026-12-19 23:25:09,582 [INFO]   → https://sportspib.com/?source=maskr&token=BkUY4krxZcrTp-3XlmUwckEsuKaOmegSST_M-Y3_r9qrHdrCmvwZJRqVAiFhZnEHmRU10e2QNloLok-q95jxV6AteUYIl7abQOVHEkLR6tCndXsd920arNMOeUWpIit6GUn-bcGsypXyANm1rViFEvFCUy_kHzRg7J78MxeDxDnsFxYPnkKs6agLJq8P_cHTi1qEVk_iPgK2hQMNq-TFve5vQoYbxgPeptzLYqUOAP5aITtPSVcXgP1WCTTB&intended=dnxaHPZuxVewd1N4kB35utnnjR13lhbk97-750wKT8_KrlKBr94sm7osegOMACdGYquFNwdXMYDiDjDcYpoCoxWYXjyVuANP5AGcqqCmJDN4VkWmFRE&ttl=1797722769&signature=8ab7b33b3315e1e531e7726f851c923049f3c5fed21a555baddf1f3bc7616d76
-2026-12-19 23:25:09,582 [INFO] 
+2026-12-20 02:01:48,871 [INFO]     Hop 1: https://maskr.blog/MNH5dIkHE9xF09T0aNAk
+2026-12-20 02:01:49,038 [INFO]     302 → https://kollypress.com/?source=maskr&token=Qec81o1BPVo6Q-3ZChPv52VIrxfkH1MrYZ5PCxRpwzAbIpEph-McXsnh0DtNM6IdlgqUukrmuuuUEz2xuf1zwBtQ2ELwX0-zF1GUCmaBgPSq14ttZWt6HWE36hEZkVyQbAHmZiikSgLmMCyjwisPBOYHRgilC_AFyQ_labsq6TaO5-2HVwUTL-d4rSqtsvtT8c2kwel4g2EMbcv3LMaoUxYeTHW6NAhTbUSI5Cbz6__icgZ9x25Lfjx3LC6ZrA&intended=e2gCgDJBT2uxuQgPunyLTo2euueZVjIkvKHYrflvpbdwNcgVEklkHsljv0IjQsjFjmPnJlosn7eBQ36DwCiIf2yqTssm5Dr_UlA64CBtG23IEEV402E&ttl=1797732168&signature=a989aa25893812272472d3b20f1f7326d96fca848c0d07fda7990c72ddfd1215
+2026-12-20 02:01:49,038 [INFO]     Hop 2: https://kollypress.com/?source=maskr&token=Qec81o1BPVo6Q-3ZChPv52VIrxfkH1MrYZ5PCxRpwzAbIpEph-McXsnh0DtNM6IdlgqUukrmuuuUEz2xuf1zwBtQ2ELwX0-zF1GUCmaBgPSq14ttZWt6HWE36hEZkVyQbAHmZiikSgLmMCyjwisPBOYHRgilC_AFyQ_labsq6TaO5-2HVwUTL-d4rSqtsvtT8c2kwel4g2EMbcv3LMaoUxYeTHW6NAhTbUSI5Cbz6__icgZ9x25Lfjx3LC6ZrA&intended=e2gCgDJBT2uxuQgPunyLTo2euueZVjIkvKHYrflvpbdwNcgVEklkHsljv0IjQsjFjmPnJlosn7eBQ36DwCiIf2yqTssm5Dr_UlA64CBtG23IEEV402E&ttl=1797732168&signature=a989aa25893812272472d3b20f1f7326d96fca848c0d07fda7990c72ddfd1215
+2026-12-20 02:01:49,039 [INFO]     ✅ Destination: https://kollypress.com/?source=maskr&token=Qec81o1BPVo6Q-3ZChPv52VIrxfkH1MrYZ5PCxRpwzAbIpEph-McXsnh0DtNM6IdlgqUukrmuuuUEz2xuf1zwBtQ2ELwX0-zF1GUCmaBgPSq14ttZWt6HWE36hEZkVyQbAHmZiikSgLmMCyjwisPBOYHRgilC_AFyQ_labsq6TaO5-2HVwUTL-d4rSqtsvtT8c2kwel4g2EMbcv3LMaoUxYeTHW6NAhTbUSI5Cbz6__icgZ9x25Lfjx3LC6ZrA&intended=e2gCgDJBT2uxuQgPunyLTo2euueZVjIkvKHYrflvpbdwNcgVEklkHsljv0IjQsjFjmPnJlosn7eBQ36DwCiIf2yqTssm5Dr_UlA64CBtG23IEEV402E&ttl=1797732168&signature=a989aa25893812272472d3b20f1f7326d96fca848c0d07fda7990c72ddfd1215
+2026-12-20 02:01:49,039 [INFO]   → https://kollypress.com/?source=maskr&token=Qec81o1BPVo6Q-3ZChPv52VIrxfkH1MrYZ5PCxRpwzAbIpEph-McXsnh0DtNM6IdlgqUukrmuuuUEz2xuf1zwBtQ2ELwX0-zF1GUCmaBgPSq14ttZWt6HWE36hEZkVyQbAHmZiikSgLmMCyjwisPBOYHRgilC_AFyQ_labsq6TaO5-2HVwUTL-d4rSqtsvtT8c2kwel4g2EMbcv3LMaoUxYeTHW6NAhTbUSI5Cbz6__icgZ9x25Lfjx3LC6ZrA&intended=e2gCgDJBT2uxuQgPunyLTo2euueZVjIkvKHYrflvpbdwNcgVEklkHsljv0IjQsjFjmPnJlosn7eBQ36DwCiIf2yqTssm5Dr_UlA64CBtG23IEEV402E&ttl=1797732168&signature=a989aa25893812272472d3b20f1f7326d96fca848c0d07fda7990c72ddfd1215
+2026-12-20 02:01:49,039 [INFO] 
 Resolving: https://maskr.blog/AUPMfoXAbYeRBr0sKFtX
-2026-12-19 23:25:09,582 [INFO]     Hop 1: https://maskr.blog/AUPMfoXAbYeRBr0sKFtX
-2026-12-19 23:25:09,769 [INFO]     302 → https://kollypress.com/?source=maskr&token=lXVBbGFXwXosR2Q_AXw5sHUXEiMMW3QLtStyVVcbNsJ4DbeGaoxRowtEU1c0yFjhZHQc8d9m242x1zgdxzUj-SxezFi4HRqe9aqk6qmRwIG85h39xR7M-vBdbVHfvrYNIphuIDjvM6VLie9EoCJ5oXe8MKW1Ht5YoUsg-zQZkLn-VmnH-Qjg162svfagrQ1zScsBFg5dSbSMB-TI3H-2Lm_RFYO2czssmz1-B8pIhM5wgVy41bbpP_uYNsHjjg&intended=d50x1P8_3gvYJ10dH51QIh3G_pPLFAdBYcNMY1ZyfiowogArXGS04rR2eRErhUObeQ-TWHf4eZwo9MR1toCTEW4wP2s-H3tp94UU3OuYJinJAp0zRGE&ttl=1797722769&signature=733ace6ce0d1ca1ca85ae7ea4d64936c050c661c3207f37dab2c13d986c99849
-2026-12-19 23:25:09,769 [INFO]     Hop 2: https://kollypress.com/?source=maskr&token=lXVBbGFXwXosR2Q_AXw5sHUXEiMMW3QLtStyVVcbNsJ4DbeGaoxRowtEU1c0yFjhZHQc8d9m242x1zgdxzUj-SxezFi4HRqe9aqk6qmRwIG85h39xR7M-vBdbVHfvrYNIphuIDjvM6VLie9EoCJ5oXe8MKW1Ht5YoUsg-zQZkLn-VmnH-Qjg162svfagrQ1zScsBFg5dSbSMB-TI3H-2Lm_RFYO2czssmz1-B8pIhM5wgVy41bbpP_uYNsHjjg&intended=d50x1P8_3gvYJ10dH51QIh3G_pPLFAdBYcNMY1ZyfiowogArXGS04rR2eRErhUObeQ-TWHf4eZwo9MR1toCTEW4wP2s-H3tp94UU3OuYJinJAp0zRGE&ttl=1797722769&signature=733ace6ce0d1ca1ca85ae7ea4d64936c050c661c3207f37dab2c13d986c99849
-2026-12-19 23:25:09,769 [INFO]     ✅ Destination: https://kollypress.com/?source=maskr&token=lXVBbGFXwXosR2Q_AXw5sHUXEiMMW3QLtStyVVcbNsJ4DbeGaoxRowtEU1c0yFjhZHQc8d9m242x1zgdxzUj-SxezFi4HRqe9aqk6qmRwIG85h39xR7M-vBdbVHfvrYNIphuIDjvM6VLie9EoCJ5oXe8MKW1Ht5YoUsg-zQZkLn-VmnH-Qjg162svfagrQ1zScsBFg5dSbSMB-TI3H-2Lm_RFYO2czssmz1-B8pIhM5wgVy41bbpP_uYNsHjjg&intended=d50x1P8_3gvYJ10dH51QIh3G_pPLFAdBYcNMY1ZyfiowogArXGS04rR2eRErhUObeQ-TWHf4eZwo9MR1toCTEW4wP2s-H3tp94UU3OuYJinJAp0zRGE&ttl=1797722769&signature=733ace6ce0d1ca1ca85ae7ea4d64936c050c661c3207f37dab2c13d986c99849
-2026-12-19 23:25:09,769 [INFO]   → https://kollypress.com/?source=maskr&token=lXVBbGFXwXosR2Q_AXw5sHUXEiMMW3QLtStyVVcbNsJ4DbeGaoxRowtEU1c0yFjhZHQc8d9m242x1zgdxzUj-SxezFi4HRqe9aqk6qmRwIG85h39xR7M-vBdbVHfvrYNIphuIDjvM6VLie9EoCJ5oXe8MKW1Ht5YoUsg-zQZkLn-VmnH-Qjg162svfagrQ1zScsBFg5dSbSMB-TI3H-2Lm_RFYO2czssmz1-B8pIhM5wgVy41bbpP_uYNsHjjg&intended=d50x1P8_3gvYJ10dH51QIh3G_pPLFAdBYcNMY1ZyfiowogArXGS04rR2eRErhUObeQ-TWHf4eZwo9MR1toCTEW4wP2s-H3tp94UU3OuYJinJAp0zRGE&ttl=1797722769&signature=733ace6ce0d1ca1ca85ae7ea4d64936c050c661c3207f37dab2c13d986c99849
-2026-12-19 23:25:09,769 [INFO] 
+2026-12-20 02:01:49,039 [INFO]     Hop 1: https://maskr.blog/AUPMfoXAbYeRBr0sKFtX
+2026-12-20 02:01:49,210 [INFO]     302 → https://sportspib.com/?source=maskr&token=YHFSO3_n9-WhYDQdAEK5yZBr-nRNcsxlhC4JIIpnHt3RagmVUOD3Vxo_tkZEjqvvcWZz9PfLzTmryz_6YPbiNLDkTbkBVInq5ClVQ6xbK-p5MLoCUofLeKMujxogwNVnF1encmuYyRvk28DhjDYVZLXsO-i6Nk5DKqp8C6iUw-F_cKgOrqcHcZJm9ZAS_M3HQjFxr8p0ulAJ1Dq7LluBaoaNgWn5I8XhM4iKHN_XUa6ZjHIBVOsWgvsfKI3J&intended=SL-3gSZuWHW1k-fPQCOKCugRTY0bJd4w2-1_rF-fCct-YnaMY6dzSsCXy8LmrCsK5ps4j0oYWPnVdiPXW9eOcvbYPF0U2C9ND0nfuxp_4fMLglr2A4E&ttl=1797732169&signature=98df90629a6e3e445786be1df77b73c63ccc102cea7b8e80d0c65fbdaf180358
+2026-12-20 02:01:49,210 [INFO]     Hop 2: https://sportspib.com/?source=maskr&token=YHFSO3_n9-WhYDQdAEK5yZBr-nRNcsxlhC4JIIpnHt3RagmVUOD3Vxo_tkZEjqvvcWZz9PfLzTmryz_6YPbiNLDkTbkBVInq5ClVQ6xbK-p5MLoCUofLeKMujxogwNVnF1encmuYyRvk28DhjDYVZLXsO-i6Nk5DKqp8C6iUw-F_cKgOrqcHcZJm9ZAS_M3HQjFxr8p0ulAJ1Dq7LluBaoaNgWn5I8XhM4iKHN_XUa6ZjHIBVOsWgvsfKI3J&intended=SL-3gSZuWHW1k-fPQCOKCugRTY0bJd4w2-1_rF-fCct-YnaMY6dzSsCXy8LmrCsK5ps4j0oYWPnVdiPXW9eOcvbYPF0U2C9ND0nfuxp_4fMLglr2A4E&ttl=1797732169&signature=98df90629a6e3e445786be1df77b73c63ccc102cea7b8e80d0c65fbdaf180358
+2026-12-20 02:01:49,210 [INFO]     ✅ Destination: https://sportspib.com/?source=maskr&token=YHFSO3_n9-WhYDQdAEK5yZBr-nRNcsxlhC4JIIpnHt3RagmVUOD3Vxo_tkZEjqvvcWZz9PfLzTmryz_6YPbiNLDkTbkBVInq5ClVQ6xbK-p5MLoCUofLeKMujxogwNVnF1encmuYyRvk28DhjDYVZLXsO-i6Nk5DKqp8C6iUw-F_cKgOrqcHcZJm9ZAS_M3HQjFxr8p0ulAJ1Dq7LluBaoaNgWn5I8XhM4iKHN_XUa6ZjHIBVOsWgvsfKI3J&intended=SL-3gSZuWHW1k-fPQCOKCugRTY0bJd4w2-1_rF-fCct-YnaMY6dzSsCXy8LmrCsK5ps4j0oYWPnVdiPXW9eOcvbYPF0U2C9ND0nfuxp_4fMLglr2A4E&ttl=1797732169&signature=98df90629a6e3e445786be1df77b73c63ccc102cea7b8e80d0c65fbdaf180358
+2026-12-20 02:01:49,210 [INFO]   → https://sportspib.com/?source=maskr&token=YHFSO3_n9-WhYDQdAEK5yZBr-nRNcsxlhC4JIIpnHt3RagmVUOD3Vxo_tkZEjqvvcWZz9PfLzTmryz_6YPbiNLDkTbkBVInq5ClVQ6xbK-p5MLoCUofLeKMujxogwNVnF1encmuYyRvk28DhjDYVZLXsO-i6Nk5DKqp8C6iUw-F_cKgOrqcHcZJm9ZAS_M3HQjFxr8p0ulAJ1Dq7LluBaoaNgWn5I8XhM4iKHN_XUa6ZjHIBVOsWgvsfKI3J&intended=SL-3gSZuWHW1k-fPQCOKCugRTY0bJd4w2-1_rF-fCct-YnaMY6dzSsCXy8LmrCsK5ps4j0oYWPnVdiPXW9eOcvbYPF0U2C9ND0nfuxp_4fMLglr2A4E&ttl=1797732169&signature=98df90629a6e3e445786be1df77b73c63ccc102cea7b8e80d0c65fbdaf180358
+2026-12-20 02:01:49,210 [INFO] 
 ==================================================
-2026-12-19 23:25:09,769 [INFO] Opening 3 pages in browser
-2026-12-19 23:25:09,769 [INFO] ====== WebDriver manager ======
-2026-12-19 23:25:09,846 [INFO] Get LATEST chromedriver version for google-chrome
-2026-12-19 23:25:09,897 [INFO] Get LATEST chromedriver version for google-chrome
-2026-12-19 23:25:09,943 [INFO] There is no [linux64] chromedriver "159.0.8154.112" for browser google-chrome "159.0.8154" in cache
-2026-12-19 23:25:09,943 [INFO] Get LATEST chromedriver version for google-chrome
-2026-12-19 23:25:10,092 [INFO] WebDriver version 159.0.8154.112 selected
-2026-12-19 23:25:10,100 [INFO] Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chromedriver-linux64.zip
-2026-12-19 23:25:10,100 [INFO] About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chromedriver-linux64.zip
-2026-12-19 23:25:10,226 [INFO] Driver downloading response is 200
-2026-12-19 23:25:10,462 [INFO] Get LATEST chromedriver version for google-chrome
-2026-12-19 23:25:10,659 [INFO] Driver has been saved in cache [/home/runner/.wdm/drivers/chromedriver/linux64/159.0.8154.112]
-2026-12-19 23:25:11,058 [INFO]   CDP: blocked 77 ad URL patterns
-2026-12-19 23:25:11,058 [INFO] 
+2026-12-20 02:01:49,211 [INFO] Opening 3 pages in browser
+2026-12-20 02:01:49,211 [INFO] ====== WebDriver manager ======
+2026-12-20 02:01:49,294 [INFO] Get LATEST chromedriver version for google-chrome
+2026-12-20 02:01:49,322 [INFO] Get LATEST chromedriver version for google-chrome
+2026-12-20 02:01:49,342 [INFO] There is no [linux64] chromedriver "159.0.8154.112" for browser google-chrome "159.0.8154" in cache
+2026-12-20 02:01:49,342 [INFO] Get LATEST chromedriver version for google-chrome
+2026-12-20 02:01:49,434 [INFO] WebDriver version 159.0.8154.112 selected
+2026-12-20 02:01:49,440 [INFO] Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chromedriver-linux64.zip
+2026-12-20 02:01:49,440 [INFO] About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chromedriver-linux64.zip
+2026-12-20 02:01:49,485 [INFO] Driver downloading response is 200
+2026-12-20 02:01:49,561 [INFO] Get LATEST chromedriver version for google-chrome
+2026-12-20 02:01:49,753 [INFO] Driver has been saved in cache [/home/runner/.wdm/drivers/chromedriver/linux64/159.0.8154.112]
+2026-12-20 02:01:51,497 [INFO]   CDP: blocked 77 ad URL patterns
+2026-12-20 02:01:51,497 [INFO] 
 ────────────────────────────────────────
-2026-12-19 23:25:11,058 [INFO]   Navigating: https://kollypress.com/?source=maskr&token=Dn9qHyA4M0BKeNK4KEhjr2nnPRgHVg9e3QuKZqdXcKuY4YBKA0WVGtgdiJy6L0EtfFZzGBK5kfn_w3hrx_zeI0MVHJjmGm3xM0diPoMvt-A8P10LQor_NJgqyPAwv18LC-g_8eZr6ZnUZ0tbIuOiMmUHsvjjBT7r0uU8N1IT4ypkh8wTxhx7RGNt2awTVSwixn-I8IiKd1BzJc9yRRTr1OKwi4C9DavaolVnvZHdrqDxBQ75jnU1h6aLVVjXVg&intended=-ol1nNlXsiDGXlNaV_ODapuM_FL9eNMalQ56TyBprrhSMJD90NsOtDj8Ouel3eOxeA6AnbbDDeKyO4i2qWlnLb1N2Q-KliWuVLDfKcLWV4IC8MtGpA&ttl=1797722769&signature=7908cc3596c025767ecb92fdbc90f68ebb023b72b62e300436c4b7f5a13e14bd
-2026-12-19 23:25:29,418 [INFO]   Waiting... (3s/15s)
-2026-12-19 23:25:32,434 [INFO]   Waiting... (6s/15s)
-2026-12-19 23:25:35,458 [INFO]   Waiting... (9s/15s)
-2026-12-19 23:25:38,480 [INFO]   Waiting... (12s/15s)
-2026-12-19 23:25:41,505 [INFO]   Waiting... (15s/15s)
-2026-12-19 23:25:41,614 [INFO]   Video iframe: https://stream2.zoloj.com/player?lang=tamil
-2026-12-19 23:25:44,666 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/tamil.m3u8?sid=45c118ec63a340a70721bf162477149cd0a7aba9de464ed39c5f76bcb67c6658
-2026-12-19 23:25:44,666 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/tamil.m3u8?sid=45c118ec63a340a70721bf162477149cd0a7aba9de464ed39c5f76bcb67c6658
-2026-12-19 23:25:44,666 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/tamil.m3u8?sid=45c118ec63a340a70721bf162477149cd0a7aba9de464ed39c5f76bcb67c6658
-2026-12-19 23:25:44,667 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/tamil.m3u8?sid=45c118ec63a340a70721bf162477149cd0a7aba9de464ed39c5f76bcb67c6658
-2026-12-19 23:25:44,676 [INFO]   Found m3u8 after 3s
-2026-12-19 23:25:44,732 [INFO]   ✅ 1 m3u8 from https://kollypress.com/?source=maskr&token=Dn9qHyA4M0BKeNK4KEhjr2nnPRgHVg9e3QuKZqdXcKuY4YBKA0WVGtgdiJy6L0EtfFZzGBK5kfn_w3hrx_zeI0MVHJjmGm3xM0diPoMvt-A8P10LQor_NJgqyPAwv18LC-g_8eZr6ZnUZ0tbIuOiMmUHsvjjBT7r0uU8N1IT4ypkh8wTxhx7RGNt2awTVSwixn-I8IiKd1BzJc9yRRTr1OKwi4C9DavaolVnvZHdrqDxBQ75jnU1h6aLVVjXVg&intended=-ol1nNlXsiDGXlNaV_ODapuM_FL9eNMalQ56TyBprrhSMJD90NsOtDj8Ouel3eOxeA6AnbbDDeKyO4i2qWlnLb1N2Q-KliWuVLDfKcLWV4IC8MtGpA&ttl=1797722769&signature=7908cc3596c025767ecb92fdbc90f68ebb023b72b62e300436c4b7f5a13e14bd
-2026-12-19 23:25:44,732 [INFO] 
+2026-12-20 02:01:51,497 [INFO]   Navigating: https://sportspib.com/?source=maskr&token=3s-UKf6TeqSErQcWGttEOYW-E4FWnwwMn7nP5aFpHg489hE1Ju_XRmVczria15JfdLdJnZY8QBHwN3mlqhumHkgcULAW_oZF7EpWhdhwVN4VtmdOWz35FAmoBwG3QwsOrtomDihuJLsO3pfzkdUfyL0FuDpVTPkfka3B867omez8QUdTnU5fd8lIiL_uQAD4Ij-kgiOqbLyESduMtRNvAgJMCNF4sGV1GqoY3VIi7i2EjsviU-UCWeIvqpCj&intended=yhqz34fCJI2XTELuoOv93D7_cIs_CiHldnOc0HOyR11unUOaav04M2meqV2RfSdTOWzW6hiDbSq5luNwHG9vEO9cT3E1P9g9sUz6zERQBUzkm7tIfg&ttl=1797732168&signature=40325b506a56f9175f74fdca0a74a5c123b336b616618b576eeb93f6a8b42593
+2026-12-20 02:02:01,521 [INFO]   Waiting... (3s/15s)
+2026-12-20 02:02:05,505 [INFO]   Waiting... (6s/15s)
+2026-12-20 02:02:08,531 [INFO]   Waiting... (9s/15s)
+2026-12-20 02:02:11,552 [INFO]   Waiting... (12s/15s)
+2026-12-20 02:02:14,576 [INFO]   Waiting... (15s/15s)
+2026-12-20 02:02:14,639 [INFO]   Video iframe: https://stream2.zoloj.com/player?lang=tamil
+2026-12-20 02:02:17,672 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/tamil.m3u8?sid=a7a7e85715464c78913003649b654cc9624e40e57b8d3b701065499f617351d0
+2026-12-20 02:02:17,673 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/tamil.m3u8?sid=a7a7e85715464c78913003649b654cc9624e40e57b8d3b701065499f617351d0
+2026-12-20 02:02:17,673 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/tamil.m3u8?sid=a7a7e85715464c78913003649b654cc9624e40e57b8d3b701065499f617351d0
+2026-12-20 02:02:17,680 [INFO]   Found m3u8 after 3s
+2026-12-20 02:02:17,734 [INFO]   ✅ 1 m3u8 from https://sportspib.com/?source=maskr&token=3s-UKf6TeqSErQcWGttEOYW-E4FWnwwMn7nP5aFpHg489hE1Ju_XRmVczria15JfdLdJnZY8QBHwN3mlqhumHkgcULAW_oZF7EpWhdhwVN4VtmdOWz35FAmoBwG3QwsOrtomDihuJLsO3pfzkdUfyL0FuDpVTPkfka3B867omez8QUdTnU5fd8lIiL_uQAD4Ij-kgiOqbLyESduMtRNvAgJMCNF4sGV1GqoY3VIi7i2EjsviU-UCWeIvqpCj&intended=yhqz34fCJI2XTELuoOv93D7_cIs_CiHldnOc0HOyR11unUOaav04M2meqV2RfSdTOWzW6hiDbSq5luNwHG9vEO9cT3E1P9g9sUz6zERQBUzkm7tIfg&ttl=1797732168&signature=40325b506a56f9175f74fdca0a74a5c123b336b616618b576eeb93f6a8b42593
+2026-12-20 02:02:17,734 [INFO] 
 ────────────────────────────────────────
-2026-12-19 23:25:44,732 [INFO]   Navigating: https://sportspib.com/?source=maskr&token=BkUY4krxZcrTp-3XlmUwckEsuKaOmegSST_M-Y3_r9qrHdrCmvwZJRqVAiFhZnEHmRU10e2QNloLok-q95jxV6AteUYIl7abQOVHEkLR6tCndXsd920arNMOeUWpIit6GUn-bcGsypXyANm1rViFEvFCUy_kHzRg7J78MxeDxDnsFxYPnkKs6agLJq8P_cHTi1qEVk_iPgK2hQMNq-TFve5vQoYbxgPeptzLYqUOAP5aITtPSVcXgP1WCTTB&intended=dnxaHPZuxVewd1N4kB35utnnjR13lhbk97-750wKT8_KrlKBr94sm7osegOMACdGYquFNwdXMYDiDjDcYpoCoxWYXjyVuANP5AGcqqCmJDN4VkWmFRE&ttl=1797722769&signature=8ab7b33b3315e1e531e7726f851c923049f3c5fed21a555baddf1f3bc7616d76
-2026-12-19 23:25:53,811 [INFO]   Waiting... (3s/15s)
-2026-12-19 23:25:56,833 [INFO]   Waiting... (6s/15s)
-2026-12-19 23:25:59,854 [INFO]   Waiting... (9s/15s)
-2026-12-19 23:26:02,874 [INFO]   Waiting... (12s/15s)
-2026-12-19 23:26:05,895 [INFO]   Waiting... (15s/15s)
-2026-12-19 23:26:05,954 [INFO]   Video iframe: https://stream2.zoloj.com/player?lang=telugu
-2026-12-19 23:26:08,987 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/telugu.m3u8?sid=02bb70a8a56a72a9218f2a52b1588e4b3d3bc5c8fca3504bf136588976b7bbbf
-2026-12-19 23:26:08,988 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/telugu.m3u8?sid=02bb70a8a56a72a9218f2a52b1588e4b3d3bc5c8fca3504bf136588976b7bbbf
-2026-12-19 23:26:08,988 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/telugu.m3u8?sid=02bb70a8a56a72a9218f2a52b1588e4b3d3bc5c8fca3504bf136588976b7bbbf
-2026-12-19 23:26:08,988 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/telugu.m3u8?sid=02bb70a8a56a72a9218f2a52b1588e4b3d3bc5c8fca3504bf136588976b7bbbf
-2026-12-19 23:26:08,988 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/telugu.m3u8?sid=02bb70a8a56a72a9218f2a52b1588e4b3d3bc5c8fca3504bf136588976b7bbbf
-2026-12-19 23:26:08,988 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/telugu.m3u8?sid=02bb70a8a56a72a9218f2a52b1588e4b3d3bc5c8fca3504bf136588976b7bbbf
-2026-12-19 23:26:08,995 [INFO]   Found m3u8 after 3s
-2026-12-19 23:26:09,049 [INFO]   ✅ 1 m3u8 from https://sportspib.com/?source=maskr&token=BkUY4krxZcrTp-3XlmUwckEsuKaOmegSST_M-Y3_r9qrHdrCmvwZJRqVAiFhZnEHmRU10e2QNloLok-q95jxV6AteUYIl7abQOVHEkLR6tCndXsd920arNMOeUWpIit6GUn-bcGsypXyANm1rViFEvFCUy_kHzRg7J78MxeDxDnsFxYPnkKs6agLJq8P_cHTi1qEVk_iPgK2hQMNq-TFve5vQoYbxgPeptzLYqUOAP5aITtPSVcXgP1WCTTB&intended=dnxaHPZuxVewd1N4kB35utnnjR13lhbk97-750wKT8_KrlKBr94sm7osegOMACdGYquFNwdXMYDiDjDcYpoCoxWYXjyVuANP5AGcqqCmJDN4VkWmFRE&ttl=1797722769&signature=8ab7b33b3315e1e531e7726f851c923049f3c5fed21a555baddf1f3bc7616d76
-2026-12-19 23:26:09,049 [INFO] 
+2026-12-20 02:02:17,734 [INFO]   Navigating: https://kollypress.com/?source=maskr&token=Qec81o1BPVo6Q-3ZChPv52VIrxfkH1MrYZ5PCxRpwzAbIpEph-McXsnh0DtNM6IdlgqUukrmuuuUEz2xuf1zwBtQ2ELwX0-zF1GUCmaBgPSq14ttZWt6HWE36hEZkVyQbAHmZiikSgLmMCyjwisPBOYHRgilC_AFyQ_labsq6TaO5-2HVwUTL-d4rSqtsvtT8c2kwel4g2EMbcv3LMaoUxYeTHW6NAhTbUSI5Cbz6__icgZ9x25Lfjx3LC6ZrA&intended=e2gCgDJBT2uxuQgPunyLTo2euueZVjIkvKHYrflvpbdwNcgVEklkHsljv0IjQsjFjmPnJlosn7eBQ36DwCiIf2yqTssm5Dr_UlA64CBtG23IEEV402E&ttl=1797732168&signature=a989aa25893812272472d3b20f1f7326d96fca848c0d07fda7990c72ddfd1215
+2026-12-20 02:02:26,482 [INFO]   Waiting... (3s/15s)
+2026-12-20 02:02:29,501 [INFO]   Waiting... (6s/15s)
+2026-12-20 02:02:32,519 [INFO]   Waiting... (9s/15s)
+2026-12-20 02:02:35,536 [INFO]   Waiting... (12s/15s)
+2026-12-20 02:02:38,553 [INFO]   Waiting... (15s/15s)
+2026-12-20 02:02:38,615 [INFO]   Video iframe: https://stream2.zoloj.com/player?lang=telugu
+2026-12-20 02:02:41,654 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/telugu.m3u8?sid=b5d82e090707b83722a5d0272468779cb60b7a33ea99b969e575dcb33eb44fa9
+2026-12-20 02:02:41,655 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/telugu.m3u8?sid=b5d82e090707b83722a5d0272468779cb60b7a33ea99b969e575dcb33eb44fa9
+2026-12-20 02:02:41,655 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/telugu.m3u8?sid=b5d82e090707b83722a5d0272468779cb60b7a33ea99b969e575dcb33eb44fa9
+2026-12-20 02:02:41,655 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/telugu.m3u8?sid=b5d82e090707b83722a5d0272468779cb60b7a33ea99b969e575dcb33eb44fa9
+2026-12-20 02:02:41,656 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/telugu.m3u8?sid=b5d82e090707b83722a5d0272468779cb60b7a33ea99b969e575dcb33eb44fa9
+2026-12-20 02:02:41,663 [INFO]   Found m3u8 after 3s
+2026-12-20 02:02:41,721 [INFO]   ✅ 1 m3u8 from https://kollypress.com/?source=maskr&token=Qec81o1BPVo6Q-3ZChPv52VIrxfkH1MrYZ5PCxRpwzAbIpEph-McXsnh0DtNM6IdlgqUukrmuuuUEz2xuf1zwBtQ2ELwX0-zF1GUCmaBgPSq14ttZWt6HWE36hEZkVyQbAHmZiikSgLmMCyjwisPBOYHRgilC_AFyQ_labsq6TaO5-2HVwUTL-d4rSqtsvtT8c2kwel4g2EMbcv3LMaoUxYeTHW6NAhTbUSI5Cbz6__icgZ9x25Lfjx3LC6ZrA&intended=e2gCgDJBT2uxuQgPunyLTo2euueZVjIkvKHYrflvpbdwNcgVEklkHsljv0IjQsjFjmPnJlosn7eBQ36DwCiIf2yqTssm5Dr_UlA64CBtG23IEEV402E&ttl=1797732168&signature=a989aa25893812272472d3b20f1f7326d96fca848c0d07fda7990c72ddfd1215
+2026-12-20 02:02:41,721 [INFO] 
 ────────────────────────────────────────
-2026-12-19 23:26:09,049 [INFO]   Navigating: https://kollypress.com/?source=maskr&token=lXVBbGFXwXosR2Q_AXw5sHUXEiMMW3QLtStyVVcbNsJ4DbeGaoxRowtEU1c0yFjhZHQc8d9m242x1zgdxzUj-SxezFi4HRqe9aqk6qmRwIG85h39xR7M-vBdbVHfvrYNIphuIDjvM6VLie9EoCJ5oXe8MKW1Ht5YoUsg-zQZkLn-VmnH-Qjg162svfagrQ1zScsBFg5dSbSMB-TI3H-2Lm_RFYO2czssmz1-B8pIhM5wgVy41bbpP_uYNsHjjg&intended=d50x1P8_3gvYJ10dH51QIh3G_pPLFAdBYcNMY1ZyfiowogArXGS04rR2eRErhUObeQ-TWHf4eZwo9MR1toCTEW4wP2s-H3tp94UU3OuYJinJAp0zRGE&ttl=1797722769&signature=733ace6ce0d1ca1ca85ae7ea4d64936c050c661c3207f37dab2c13d986c99849
-2026-12-19 23:26:17,745 [INFO]   Waiting... (3s/15s)
-2026-12-19 23:26:20,763 [INFO]   Waiting... (6s/15s)
-2026-12-19 23:26:23,781 [INFO]   Waiting... (9s/15s)
-2026-12-19 23:26:26,798 [INFO]   Waiting... (12s/15s)
-2026-12-19 23:26:29,814 [INFO]   Waiting... (15s/15s)
-2026-12-19 23:26:29,874 [INFO]   Video iframe: https://stream2.zoloj.com/player?lang=malayalam
-2026-12-19 23:26:32,911 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/malayalam.m3u8?sid=034c8e9bbe7fc9fb895713e0a240f1956c1e68f21da78cd898e23cfe3155b87a
-2026-12-19 23:26:32,911 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/malayalam.m3u8?sid=034c8e9bbe7fc9fb895713e0a240f1956c1e68f21da78cd898e23cfe3155b87a
-2026-12-19 23:26:32,912 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/malayalam.m3u8?sid=034c8e9bbe7fc9fb895713e0a240f1956c1e68f21da78cd898e23cfe3155b87a
-2026-12-19 23:26:32,912 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/malayalam.m3u8?sid=034c8e9bbe7fc9fb895713e0a240f1956c1e68f21da78cd898e23cfe3155b87a
-2026-12-19 23:26:32,918 [INFO]   Found m3u8 after 3s
-2026-12-19 23:26:32,972 [INFO]   ✅ 1 m3u8 from https://kollypress.com/?source=maskr&token=lXVBbGFXwXosR2Q_AXw5sHUXEiMMW3QLtStyVVcbNsJ4DbeGaoxRowtEU1c0yFjhZHQc8d9m242x1zgdxzUj-SxezFi4HRqe9aqk6qmRwIG85h39xR7M-vBdbVHfvrYNIphuIDjvM6VLie9EoCJ5oXe8MKW1Ht5YoUsg-zQZkLn-VmnH-Qjg162svfagrQ1zScsBFg5dSbSMB-TI3H-2Lm_RFYO2czssmz1-B8pIhM5wgVy41bbpP_uYNsHjjg&intended=d50x1P8_3gvYJ10dH51QIh3G_pPLFAdBYcNMY1ZyfiowogArXGS04rR2eRErhUObeQ-TWHf4eZwo9MR1toCTEW4wP2s-H3tp94UU3OuYJinJAp0zRGE&ttl=1797722769&signature=733ace6ce0d1ca1ca85ae7ea4d64936c050c661c3207f37dab2c13d986c99849
-2026-12-19 23:26:33,219 [INFO] 
+2026-12-20 02:02:41,721 [INFO]   Navigating: https://sportspib.com/?source=maskr&token=YHFSO3_n9-WhYDQdAEK5yZBr-nRNcsxlhC4JIIpnHt3RagmVUOD3Vxo_tkZEjqvvcWZz9PfLzTmryz_6YPbiNLDkTbkBVInq5ClVQ6xbK-p5MLoCUofLeKMujxogwNVnF1encmuYyRvk28DhjDYVZLXsO-i6Nk5DKqp8C6iUw-F_cKgOrqcHcZJm9ZAS_M3HQjFxr8p0ulAJ1Dq7LluBaoaNgWn5I8XhM4iKHN_XUa6ZjHIBVOsWgvsfKI3J&intended=SL-3gSZuWHW1k-fPQCOKCugRTY0bJd4w2-1_rF-fCct-YnaMY6dzSsCXy8LmrCsK5ps4j0oYWPnVdiPXW9eOcvbYPF0U2C9ND0nfuxp_4fMLglr2A4E&ttl=1797732169&signature=98df90629a6e3e445786be1df77b73c63ccc102cea7b8e80d0c65fbdaf180358
+2026-12-20 02:02:49,120 [INFO]   Waiting... (3s/15s)
+2026-12-20 02:02:52,143 [INFO]   Waiting... (6s/15s)
+2026-12-20 02:02:55,164 [INFO]   Waiting... (9s/15s)
+2026-12-20 02:02:58,192 [INFO]   Waiting... (12s/15s)
+2026-12-20 02:03:01,213 [INFO]   Waiting... (15s/15s)
+2026-12-20 02:03:01,278 [INFO]   Video iframe: https://stream2.zoloj.com/player?lang=malayalam
+2026-12-20 02:03:04,312 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/malayalam.m3u8?sid=8855809623c67cbd66032e90efe9e65b7170cb2fc57ec237fc43181ce45a3901
+2026-12-20 02:03:04,313 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/malayalam.m3u8?sid=8855809623c67cbd66032e90efe9e65b7170cb2fc57ec237fc43181ce45a3901
+2026-12-20 02:03:04,313 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/malayalam.m3u8?sid=8855809623c67cbd66032e90efe9e65b7170cb2fc57ec237fc43181ce45a3901
+2026-12-20 02:03:04,313 [INFO]   🎯 CDP: https://stream2.zoloj.com/stream/malayalam.m3u8?sid=8855809623c67cbd66032e90efe9e65b7170cb2fc57ec237fc43181ce45a3901
+2026-12-20 02:03:04,320 [INFO]   Found m3u8 after 3s
+2026-12-20 02:03:04,374 [INFO]   ✅ 1 m3u8 from https://sportspib.com/?source=maskr&token=YHFSO3_n9-WhYDQdAEK5yZBr-nRNcsxlhC4JIIpnHt3RagmVUOD3Vxo_tkZEjqvvcWZz9PfLzTmryz_6YPbiNLDkTbkBVInq5ClVQ6xbK-p5MLoCUofLeKMujxogwNVnF1encmuYyRvk28DhjDYVZLXsO-i6Nk5DKqp8C6iUw-F_cKgOrqcHcZJm9ZAS_M3HQjFxr8p0ulAJ1Dq7LluBaoaNgWn5I8XhM4iKHN_XUa6ZjHIBVOsWgvsfKI3J&intended=SL-3gSZuWHW1k-fPQCOKCugRTY0bJd4w2-1_rF-fCct-YnaMY6dzSsCXy8LmrCsK5ps4j0oYWPnVdiPXW9eOcvbYPF0U2C9ND0nfuxp_4fMLglr2A4E&ttl=1797732169&signature=98df90629a6e3e445786be1df77b73c63ccc102cea7b8e80d0c65fbdaf180358
+2026-12-20 02:03:04,544 [INFO] 
 RESULTS: 3 streams
-2026-12-19 23:26:33,219 [INFO]   1. https://stream2.zoloj.com/stream/tamil.m3u8?sid=45c118ec63a340a70721bf162477149cd0a7aba9de464ed39c5f76bcb67c6658
-2026-12-19 23:26:33,219 [INFO]   2. https://stream2.zoloj.com/stream/telugu.m3u8?sid=02bb70a8a56a72a9218f2a52b1588e4b3d3bc5c8fca3504bf136588976b7bbbf
-2026-12-19 23:26:33,219 [INFO]   3. https://stream2.zoloj.com/stream/malayalam.m3u8?sid=034c8e9bbe7fc9fb895713e0a240f1956c1e68f21da78cd898e23cfe3155b87a
-2026-12-19 23:26:33,220 [INFO] 
+2026-12-20 02:03:04,544 [INFO]   1. https://stream2.zoloj.com/stream/telugu.m3u8?sid=b5d82e090707b83722a5d0272468779cb60b7a33ea99b969e575dcb33eb44fa9
+2026-12-20 02:03:04,544 [INFO]   2. https://stream2.zoloj.com/stream/malayalam.m3u8?sid=8855809623c67cbd66032e90efe9e65b7170cb2fc57ec237fc43181ce45a3901
+2026-12-20 02:03:04,544 [INFO]   3. https://stream2.zoloj.com/stream/tamil.m3u8?sid=a7a7e85715464c78913003649b654cc9624e40e57b8d3b701065499f617351d0
+2026-12-20 02:03:04,545 [INFO] 
 ✅ Wrote 3 streams (live)
-2026-12-19 23:26:33,220 [INFO] Done!
+2026-12-20 02:03:04,545 [INFO] Done!
