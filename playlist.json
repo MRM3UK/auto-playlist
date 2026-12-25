@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-25 05:42:51 UTC",
+  "updated": "2026-12-25 12:37:42 UTC",
   "status": "live",
   "source": "https://www.tamiltvserial.com/all-bigg-boss-live-24-7/",
   "total_streams": 3,
   "streams": [
     {
       "id": 1,
-      "url": "https://stream2.zoloj.com/stream/malayalam.m3u8?sid=986e26e810273a7df7fe30e241ba56d4caabb55992d8f408041b6552bf23364d"
+      "url": "https://stream2.zoloj.com/stream/telugu.m3u8?sid=39374099db2bc60c8cb442cfe42a4dee96ddd92f2135be5dcef09a3fbfe559a0"
     },
     {
       "id": 2,
-      "url": "https://stream2.zoloj.com/stream/telugu.m3u8?sid=c0e77fe005b7a44fee9a94c3b9f17aaa30c3332637d46b58a288227adb5f006e"
+      "url": "https://stream2.zoloj.com/stream/tamil.m3u8?sid=e427a6cc742dd4d5398a339d05c6e7cc72ab79f3f6381112cb0fdd4d6cec151a"
     },
     {
       "id": 3,
-      "url": "https://stream2.zoloj.com/stream/tamil.m3u8?sid=f195d4df09b35be0c13edf569ccbdbe78ae42785d1a2b02923bd4cb87eee0a71"
+      "url": "https://stream2.zoloj.com/stream/malayalam.m3u8?sid=48851b73472e2e3b5ee0b81663eb42c8ecc14c7254c11fa2fb561a6b80fab7de"
     }
   ]
 }
